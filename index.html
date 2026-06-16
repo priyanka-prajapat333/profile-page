@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="profile-card">
+            <h1>My Profile</h1>
+
+            <img
+                src="data:image/png;base64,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" />
+            <h2>Priyanka Prajapat</h2>
+
+            <p><strong>Education:</strong> B.Tech (Computer Science), JECRC University</p>
+
+            <h3>Skills</h3>
+            <ul>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+            </ul>
+
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Travelling</li>
+                <li>Listening to Music</li>
+                <li>Photography</li>
+            </ul>
+        </div>
+
+        <div class="form-card">
+            <h2>Registration Form</h2>
+
+            <form>
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Mobile Number:</label>
+                <input type="tel" placeholder="Enter mobile number">
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </div>
+
+                <label>Skills:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.container{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.profile-card,
+.form-card{
+background:white;
+padding:25px;
+border:2px solid #ddd;
+border-radius:10px;
+width:350px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.profile-card{
+text-align:center;
+}
+
+.profile-card img{
+width:150px;
+height:150px;
+border-radius:50%;
+margin:15px 0;
+}
+
+h1,h2,h3{
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+}
+
+ul{
+margin-bottom:15px;
+padding-left:20px;
+text-align:left;
+}
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+label{
+margin-top:10px;
+margin-bottom:5px;
+font-weight:bold;
+}
+
+input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.radio-group,
+.checkbox-group{
+margin-top:5px;
+margin-bottom:10px;
+}
+
+button{
+margin-top:15px;
+padding:10px;
+border:none;
+background:#4CAF50;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#45a049;
+}
